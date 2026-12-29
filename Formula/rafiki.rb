@@ -1,25 +1,25 @@
 class Rafiki < Formula
   desc "Formatter, linter and language server for the Monkey C language"
   homepage "https://bombsimon.github.io/rafiki/"
-  version "0.4.3"
+  version "0.4.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bombsimon/rafiki/releases/download/0.4.3/rafiki-aarch64-apple-darwin.tar.xz"
-      sha256 "7c2a28a26502f444ff30bf26f269dd8b7e258ebec4c6f86996d1bfed4c80bfcb"
+      url "https://github.com/bombsimon/rafiki/releases/download/0.4.4/rafiki-aarch64-apple-darwin.tar.xz"
+      sha256 "bf4d2caa98cd8edef114f3145e2a76dd6ed0c63838c516d35bb0d2ee39db18d3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bombsimon/rafiki/releases/download/0.4.3/rafiki-x86_64-apple-darwin.tar.xz"
-      sha256 "9c7d2ae62725887a3b277bab3520a8a9b8de1c25d735761def48b6a1269c1138"
+      url "https://github.com/bombsimon/rafiki/releases/download/0.4.4/rafiki-x86_64-apple-darwin.tar.xz"
+      sha256 "df6ff838f3dc2f7116cd7437cd540489014be6b10bf80398a89af5bd85ae6dcb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bombsimon/rafiki/releases/download/0.4.3/rafiki-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "38308f18facf27f75ce79c95e86160bed028779b3e3c46568b9b1a67e1d94c33"
+      url "https://github.com/bombsimon/rafiki/releases/download/0.4.4/rafiki-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a5c015699b50d442e069363d29e789d379e60159c1b91ebd70c3b4eb949b17aa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bombsimon/rafiki/releases/download/0.4.3/rafiki-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "976b750b3aea29950d3aeae6801bc069d605d7ef4c5b3f0a52bd62286b24670c"
+      url "https://github.com/bombsimon/rafiki/releases/download/0.4.4/rafiki-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a88794d0f682c01169a79f50b8b7257b7f29ed17863eba4eaf2107c5ef8df9a2"
     end
   end
   license "MIT"
